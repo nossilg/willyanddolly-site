@@ -31,6 +31,20 @@ Inspired by Omarchy, the keyboard-first Linux desktop, and its 4.5 release: fift
 - Strip 1, All of Them: https://willyanddolly.com/strips/wd089.md
 - Strip 2, A Room for Us: https://willyanddolly.com/strips/wd090.md
 
+### Episode 6 · Just Ask
+
+Four strips about asking: a picture that takes the stairs, a word that comes out wrong, a house that asks first, and a helper who comes back the same. A 4 minutes cartoon with sound.
+
+Inspired by talking to your computer instead of typing, and by helpers that ask before they touch your things.
+
+- Its page: https://willyanddolly.com/just-ask/
+- Video: https://willyanddolly.com/just-ask.mp4 (captions: https://willyanddolly.com/just-ask.vtt)
+- The short, told in words: https://willyanddolly.com/just-ask.md
+- Strip 1, Magic: https://willyanddolly.com/strips/wd138.md
+- Strip 2, He Meant Picture: https://willyanddolly.com/strips/wd139.md
+- Strip 3, Good Guests: https://willyanddolly.com/strips/wd140.md
+- Strip 4, Same Me: https://willyanddolly.com/strips/wd141.md
+
 ### Episode 5 · Everyone Brought Pie
 
 Five strips about one big family dinner: a goodnight for the whole house, more pie than anyone asked for, who counts, going around the table, and one bite of pie nobody will take. A 4 minutes cartoon with sound.

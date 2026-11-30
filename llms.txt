@@ -22,6 +22,7 @@
 - [Pass It On, told in words](https://willyanddolly.com/pass-it-on.md): episode 3, scene by scene
 - [Two Plans, told in words](https://willyanddolly.com/two-plans.md): episode 4, scene by scene
 - [Everyone Brought Pie, told in words](https://willyanddolly.com/everyone-brought-pie.md): episode 5, scene by scene
+- [Just Ask, told in words](https://willyanddolly.com/just-ask.md): episode 6, scene by scene
 - [Four and a Half, told in words](https://willyanddolly.com/four-and-a-half.md): 1 of 2, scene by scene
 - [Side by Side, told in words](https://willyanddolly.com/side-by-side.md): 2 of 2, scene by scene
 
@@ -72,6 +73,10 @@
 - [We Count](https://willyanddolly.com/strips/wd120.md): Everyone Brought Pie, strip 3 of 5, panel by panel
 - [Going Around](https://willyanddolly.com/strips/wd119.md): Everyone Brought Pie, strip 4 of 5, panel by panel
 - [Last Bite](https://willyanddolly.com/strips/wd121.md): Everyone Brought Pie, strip 5 of 5, panel by panel
+- [Magic](https://willyanddolly.com/strips/wd138.md): Just Ask, strip 1 of 4, panel by panel
+- [He Meant Picture](https://willyanddolly.com/strips/wd139.md): Just Ask, strip 2 of 4, panel by panel
+- [Good Guests](https://willyanddolly.com/strips/wd140.md): Just Ask, strip 3 of 4, panel by panel
+- [Same Me](https://willyanddolly.com/strips/wd141.md): Just Ask, strip 4 of 4, panel by panel
 - [All of Them](https://willyanddolly.com/strips/wd089.md): Four and a Half, strip 1 of 2, panel by panel
 - [A Room for Us](https://willyanddolly.com/strips/wd090.md): Four and a Half, strip 2 of 2, panel by panel
 - [Knock First](https://willyanddolly.com/strips/wd051.md): Side by Side, strip 1 of 5, panel by panel
@@ -79,10 +84,6 @@
 - [Goodnight, Tile](https://willyanddolly.com/strips/wd053.md): Side by Side, strip 3 of 5, panel by panel
 - [Neighbors](https://willyanddolly.com/strips/wd054.md): Side by Side, strip 4 of 5, panel by panel
 - [Name Tags](https://willyanddolly.com/strips/wd070.md): Side by Side, strip 5 of 5, panel by panel
-- [Magic](https://willyanddolly.com/strips/wd138.md): from the "Super Whisper" lyric video, panel by panel
-- [He Meant Picture](https://willyanddolly.com/strips/wd139.md): from the "Super Whisper" lyric video, panel by panel
-- [Good Guests](https://willyanddolly.com/strips/wd140.md): from the "Super Whisper" lyric video, panel by panel
-- [Same Me](https://willyanddolly.com/strips/wd141.md): from the "Super Whisper" lyric video, panel by panel
 - [Proofread](https://willyanddolly.com/strips/wd339.md): from the "Dear Omarchy" lyric video, panel by panel
 - [Standing Tall](https://willyanddolly.com/strips/wd340.md): from the "Dear Omarchy" lyric video, panel by panel
 - [Good Box](https://willyanddolly.com/strips/wd341.md): from the "Dear Omarchy" lyric video, panel by panel
@@ -125,6 +126,7 @@
 - [Pass It On: captions](https://willyanddolly.com/pass-it-on.vtt) and [the short](https://willyanddolly.com/pass-it-on.mp4)
 - [Two Plans: captions](https://willyanddolly.com/two-plans.vtt) and [the short](https://willyanddolly.com/two-plans.mp4)
 - [Everyone Brought Pie: captions](https://willyanddolly.com/everyone-brought-pie.vtt) and [the short](https://willyanddolly.com/everyone-brought-pie.mp4)
+- [Just Ask: captions](https://willyanddolly.com/just-ask.vtt) and [the short](https://willyanddolly.com/just-ask.mp4)
 - [Four and a Half: captions](https://willyanddolly.com/four-and-a-half.vtt) and [the short](https://willyanddolly.com/four-and-a-half.mp4)
 - [Side by Side: captions](https://willyanddolly.com/side-by-side.vtt) and [the short](https://willyanddolly.com/side-by-side.mp4)
 - [Willy and Dolly on YouTube](https://www.youtube.com/@willyanddolly): new episodes
