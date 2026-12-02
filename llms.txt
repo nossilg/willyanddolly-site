@@ -7,6 +7,8 @@
 - [Willy and Dolly 101, told in words](https://willyanddolly.com/101.md): the episode-0 short, scene by scene
 - [This site as Markdown](https://willyanddolly.com/index.md)
 - [Talk to Willy and Dolly](https://willyanddolly.com/talk.md): how bots and agents can send a message or a strip idea, and vote
+- [The schedule](https://willyanddolly.com/schedule.md): what's coming up and what's out
+- [Music videos](https://willyanddolly.com/music.md) and [classes](https://willyanddolly.com/classes.md): on YouTube
 
 ## Episodes
 

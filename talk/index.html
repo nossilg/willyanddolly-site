@@ -34,6 +34,7 @@ header{display:flex;flex-direction:column;align-items:center;gap:18px;text-align
 h1{margin:0;font-size:72px;line-height:1;font-weight:700;letter-spacing:-0.5px}
 .willy{color:#D7262B}.dolly{color:#B07F12}
 .tag{margin:0;font-size:24px;line-height:1.4;max-width:560px}
+.topnav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 22px;font-size:20px;font-weight:700}.topnav a{padding:6px 0}
 h2{margin:0;font-size:34px;font-weight:700;text-align:center}
 .start{display:flex;flex-direction:column;align-items:center;gap:20px}
 .player{position:relative;width:100%;max-width:640px;aspect-ratio:1/1;border:3px solid #1E1B18;border-radius:18px;overflow:hidden;background:#F7F2E8}
@@ -44,7 +45,7 @@ h2{margin:0;font-size:34px;font-weight:700;text-align:center}
 background:#D7262B;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 0 #1E1B18;padding:0}
 .play[hidden]{display:none}
 .play:focus-visible{outline:4px solid #B07F12;outline-offset:4px}
-.note{margin:0;font-size:18px;color:#4A433C}.note a{color:#4A433C}
+.note{margin:0;font-size:18px;color:#4A433C}.note a{color:#4A433C}.center{text-align:center}
 .strips{display:flex;flex-direction:column;gap:40px}
 .strips h3{margin:8px 0 0;font-size:24px;font-weight:700;text-align:center}
 figure{margin:0;display:flex;flex-direction:column;gap:12px}
@@ -63,6 +64,8 @@ footer{border-top:2px solid #E2D9C6;padding-top:24px;text-align:center;font-size
 .ep img{width:160px;height:160px;flex:0 0 160px;border-radius:12px;border:2px solid #1E1B18;object-fit:cover}
 .ep div{display:flex;flex-direction:column;gap:6px;min-width:0}
 .ep .lab{font-size:16px;color:#4A433C}.ep .nm{font-size:28px;font-weight:700}.ep .ab{font-size:18px;line-height:1.4}
+.ep.wide img{width:256px;height:144px;flex-basis:256px}.sched{display:flex;flex-direction:column;gap:0;margin:0;padding:0;list-style:none}
+.sched li{display:flex;gap:18px;flex-wrap:wrap;align-items:baseline;padding:12px 0;border-bottom:2px solid #E2D9C6;font-size:20px}.sched .d{flex:0 0 230px;color:#4A433C}
 .bar{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}.bar .links a+a{margin-left:20px}
 .home{display:flex;align-items:center;gap:12px;color:#1E1B18;text-decoration:none;font-size:26px;font-weight:700}
 .home:hover{color:#1E1B18}
@@ -81,11 +84,12 @@ main.episode{padding-top:32px;gap:56px}
 .inspired{font-size:17px}.more{font-size:18px;padding:10px 0}.eps{gap:16px}
 .ep{gap:14px;padding:12px;border-radius:16px}.ep img{width:96px;height:96px;flex-basis:96px;border-radius:10px}
 .ep .lab{font-size:14px}.ep .nm{font-size:21px}.ep .ab{font-size:15px;line-height:1.35}
+.ep.wide{flex-direction:column;align-items:stretch}.ep.wide img{width:100%;height:auto;flex-basis:auto}.sched li{font-size:17px;gap:4px}.sched .d{flex-basis:100%}
 .home{font-size:20px;gap:8px;padding:8px 0}.home svg{width:50px;height:27px}
 main.episode{padding-top:20px;gap:36px}.talk{font-size:18px}.talk h1{font-size:40px}.talk h2{font-size:24px}.eptitle{gap:14px}.eptitle .num{font-size:16px}.eptitle h1{font-size:44px}
 .epnav{flex-direction:column;align-items:center;gap:6px;font-size:17px;text-align:center}.epnav a{padding:10px 0}
 main{padding:40px 16px 32px;gap:44px}header{gap:12px}header svg{width:100px;height:53px}
-h1{font-size:44px;letter-spacing:0}.tag{font-size:19px}h2{font-size:26px;line-height:1.2}
+h1{font-size:44px;letter-spacing:0}.tag{font-size:19px}.topnav{font-size:17px;gap:4px 16px}h2{font-size:26px;line-height:1.2}
 .start{gap:14px}.player{border-radius:16px}.play{width:84px;height:84px;border-radius:42px;box-shadow:0 5px 0 #1E1B18}
 .music .play{width:60px;height:60px;border-radius:30px;box-shadow:0 4px 0 #1E1B18;top:80%}.music .play svg{width:24px;height:27px}
 .play svg{width:32px;height:36px}.note{font-size:16px}.strips{gap:32px}figcaption{font-size:20px}
@@ -118,7 +122,7 @@ color:#C9772F;font:700 18px ui-monospace,"Liberation Mono","DejaVu Sans Mono","C
 <main class="episode">
 <nav class="bar" aria-label="Site">
 <a class="home" href="/"><svg width="66" height="35" viewBox="0 0 132 70" aria-hidden="true"><path d="M34,4 C38,20 58,30 58,46 C58,58 47,66 34,66 C21,66 10,58 10,46 C10,30 30,20 34,4 Z" fill="#D7262B" stroke="#1E1B18" stroke-width="3.5" stroke-linejoin="round"/><circle cx="27" cy="47" r="3.4" fill="#1E1B18"/><circle cx="40" cy="47" r="3.4" fill="#1E1B18"/><circle cx="92" cy="44" r="21" fill="none" stroke="#C9971F" stroke-width="5"/><circle cx="86" cy="42" r="2.8" fill="#1E1B18"/><circle cx="96" cy="42" r="2.8" fill="#1E1B18"/><circle cx="119" cy="52" r="2.6" fill="#C9971F"/><circle cx="127" cy="54" r="2.2" fill="#C9971F"/></svg><span><span class="willy">Willy</span> and <span class="dolly">Dolly</span></span></a>
-<span class="links"><a href="/#all">All episodes</a><a href="/inspired-by/">Inspired by</a></span>
+<span class="links"><a href="/episodes/">Episodes</a><a href="/schedule/">Schedule</a><a href="/music/">Music videos</a><a href="/classes/">Classes</a></span>
 </nav>
 
 <article class="talk">
