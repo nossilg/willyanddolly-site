@@ -106,11 +106,11 @@
 - [Mostly](https://willyanddolly.com/strips/wd351.md): The strips in One Clip Isn’t a Video, panel by panel
 - [Still Works](https://willyanddolly.com/strips/wd352.md): The strips in One Clip Isn’t a Video, panel by panel
 - [Bricks](https://willyanddolly.com/strips/wd353.md): The strips in One Clip Isn’t a Video, panel by panel
-- [A Magician Never Tells](https://willyanddolly.com/strips/wd381.md): Still Magic (Episode 7), panel by panel
-- [Your Turn](https://willyanddolly.com/strips/wd382.md): Still Magic (Episode 7), panel by panel
-- [Still Magic (Take 1)](https://willyanddolly.com/strips/wd380.md): Still Magic (Episode 7), panel by panel
-- [Still Magic (Take 2)](https://willyanddolly.com/strips/wd383.md): Still Magic (Episode 7), panel by panel
-- [Still Magic (Take 3)](https://willyanddolly.com/strips/wd384.md): Still Magic (Episode 7), panel by panel
+- [A Magician Never Tells](https://willyanddolly.com/strips/wd381.md): Still Magic, panel by panel
+- [Your Turn](https://willyanddolly.com/strips/wd382.md): Still Magic, panel by panel
+- [Still Magic (Take 1)](https://willyanddolly.com/strips/wd380.md): Still Magic, panel by panel
+- [Still Magic (Take 2)](https://willyanddolly.com/strips/wd383.md): Still Magic, panel by panel
+- [Still Magic (Take 3)](https://willyanddolly.com/strips/wd384.md): Still Magic, panel by panel
 
 ## Optional
 
