@@ -7,6 +7,7 @@ Our music videos. Each one plays on YouTube.
 - [The R Is Silent](https://youtu.be/SmOUdxjns4U): And how to say it: "The R Is Silent (Oh-MAH-chee)," a lyric video with Willy and Dolly as guests. Watch on YouTube →
 - [Super Whisper](https://youtu.be/_pkBurDW2tI): And how to talk to it: "Super Whisper," a lyric video with Willy and Dolly as guests. Watch on YouTube →
 - [Dear Omarchy](https://youtu.be/oWhc1i_fwfU): And a love letter to it: "Dear Omarchy," a lyric video with Willy and Dolly as guests. Watch on YouTube →
+- [Let's Omarchy](https://youtu.be/GztgAuhJ0vk): And a send-off for an old laptop that isn't done yet: "Let's Omarchy," a lyric video with Willy and Dolly as guests. Watch on YouTube →
 - [Same Time Tomorrow](https://youtu.be/nexTJnJMQjQ): "Same Time Tomorrow," a pub-punk lyric video about Willy and Dolly's second job. Watch on YouTube →
 - [Make, Not Molt](https://youtu.be/zGucwa9LkKo): "Make, Not Molt," a Willy and Dolly lyric video, made with the free kit it sings about. Watch on YouTube →
 - [Make, Not Molt: The Other Phone](https://youtu.be/2sxd3C6Bs3E): "Make, Not Molt: The Other Phone," a remix. Same song, a garage-punk take. Watch on YouTube →
