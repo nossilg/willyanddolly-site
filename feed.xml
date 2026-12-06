@@ -5,7 +5,7 @@
   <link rel="self" type="application/atom+xml" href="https://willyanddolly.com/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://willyanddolly.com/"/>
   <id>https://willyanddolly.com/</id>
-  <updated>2026-11-30T12:04:00Z</updated>
+  <updated>2026-12-06T12:02:00Z</updated>
   <author><name>Willy and Dolly</name></author>
   <icon>https://willyanddolly.com/favicon.svg</icon>
   <entry>
@@ -640,6 +640,37 @@
     <published>2026-11-30T12:04:00Z</published>
     <updated>2026-11-30T12:04:00Z</updated>
     <summary type="text">A MEMORY bar beside Willy, nearly empty. John types: one more tiny thing. Willy: Running low! Back in a blink! He goes out one door; Dolly waits alone, her trail growing. He comes back through the other, the bar full. Willy: All full! Same Willy! Dolly: Do you remember me? Willy: Of course. You always ask first. Her trail is gone.</summary>
+  </entry>
+  <entry>
+    <id>tag:willyanddolly.com,2026-12-06:short/tally</id>
+    <title>Tally (episode 7)</title>
+    <link rel="alternate" type="text/html" href="https://willyanddolly.com/tally/"/>
+    <link rel="alternate" type="text/markdown" href="https://willyanddolly.com/tally.md"/>
+    <link rel="enclosure" type="video/mp4" href="https://willyanddolly.com/tally.mp4" length="4702712"/>
+    <link rel="related" type="text/html" href="https://youtu.be/RgNj-4fOlD0"/>
+    <published>2026-12-06T12:00:00Z</published>
+    <updated>2026-12-06T12:00:00Z</updated>
+    <summary type="text">Episode 7: the two strips as a 1 minute cartoon with sound. Two strips about keeping count: eleven tasks and one hard question, then one thing finished, and a rest.</summary>
+  </entry>
+  <entry>
+    <id>tag:willyanddolly.com,2026-12-06:strip/wd013</id>
+    <title>Tally (Tally, strip 1)</title>
+    <link rel="alternate" type="text/html" href="https://willyanddolly.com/tally/#wd013"/>
+    <link rel="alternate" type="text/markdown" href="https://willyanddolly.com/strips/wd013.md"/>
+    <link rel="enclosure" type="image/png" href="https://willyanddolly.com/strips/wd013.png" length="68813"/>
+    <published>2026-12-06T12:01:00Z</published>
+    <updated>2026-12-06T12:01:00Z</updated>
+    <summary type="text">Willy stands tall with eleven tally marks by his tip. Willy: Eleven tasks today! Dolly: How many went right? Willy looks up at his marks, quiet. A twelfth mark pops in as he answers. Willy: They’re all tasks. Dolly’s eyes slide to the new mark.</summary>
+  </entry>
+  <entry>
+    <id>tag:willyanddolly.com,2026-12-06:strip/wd014</id>
+    <title>Resting (Tally, strip 2)</title>
+    <link rel="alternate" type="text/html" href="https://willyanddolly.com/tally/#wd014"/>
+    <link rel="alternate" type="text/markdown" href="https://willyanddolly.com/strips/wd014.md"/>
+    <link rel="enclosure" type="image/png" href="https://willyanddolly.com/strips/wd014.png" length="74705"/>
+    <published>2026-12-06T12:02:00Z</published>
+    <updated>2026-12-06T12:02:00Z</updated>
+    <summary type="text">Willy stands tall with one tally mark by his tip, Dolly far off. He slowly settles into a puddle. John types: u ok? Willy, still puddled: Just resting. Dolly lands beside him, her trail down to one dot. Dolly: He finished something.</summary>
   </entry>
   <entry>
     <id>tag:willyanddolly.com,2026-11-05:short/fourandahalf</id>

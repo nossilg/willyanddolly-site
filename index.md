@@ -31,6 +31,18 @@ Inspired by Omarchy, the keyboard-first Linux desktop, and its 4.5 release: fift
 - Strip 1, All of Them: https://willyanddolly.com/strips/wd089.md
 - Strip 2, A Room for Us: https://willyanddolly.com/strips/wd090.md
 
+### Episode 7 · Tally
+
+Two strips about keeping count: eleven tasks and one hard question, then one thing finished, and a rest. A 1 minute cartoon with sound.
+
+Inspired by long days of small tasks, and by counting what got done instead of what went right. Then a rest, because finishing something counts too.
+
+- Its page: https://willyanddolly.com/tally/
+- Video: https://willyanddolly.com/tally.mp4 (captions: https://willyanddolly.com/tally.vtt)
+- The short, told in words: https://willyanddolly.com/tally.md
+- Strip 1, Tally: https://willyanddolly.com/strips/wd013.md
+- Strip 2, Resting: https://willyanddolly.com/strips/wd014.md
+
 ### Episode 6 · Just Ask
 
 Four strips about asking: a picture that takes the stairs, a word that comes out wrong, a house that asks first, and a helper who comes back the same. A 4 minutes cartoon with sound.
