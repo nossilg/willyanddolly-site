@@ -11,3 +11,4 @@ Our music videos. Each one plays on YouTube.
 - [Same Time Tomorrow](https://youtu.be/nexTJnJMQjQ): "Same Time Tomorrow," a pub-punk lyric video about Willy and Dolly's second job. Watch on YouTube →
 - [Make, Not Molt](https://youtu.be/zGucwa9LkKo): "Make, Not Molt," a Willy and Dolly lyric video, made with the free kit it sings about. Watch on YouTube →
 - [Make, Not Molt: The Other Phone](https://youtu.be/2sxd3C6Bs3E): "Make, Not Molt: The Other Phone," a remix. Same song, a garage-punk take. Watch on YouTube →
+- [Ninety-Nine Magic Prompts](https://youtu.be/QGsIYzlIlHQ): "Ninety-Nine Magic Prompts," an old-time medicine show song. The secret inside is two words: just try. Watch on YouTube →
