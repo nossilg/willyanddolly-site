@@ -5,7 +5,7 @@
   <link rel="self" type="application/atom+xml" href="https://willyanddolly.com/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://willyanddolly.com/"/>
   <id>https://willyanddolly.com/</id>
-  <updated>2026-12-06T12:04:00Z</updated>
+  <updated>2026-12-14T12:05:00Z</updated>
   <author><name>Willy and Dolly</name></author>
   <icon>https://willyanddolly.com/favicon.svg</icon>
   <entry>
@@ -671,6 +671,67 @@
     <published>2026-12-06T12:02:00Z</published>
     <updated>2026-12-06T12:02:00Z</updated>
     <summary type="text">Willy stands tall with one tally mark by his tip, Dolly far off. He slowly settles into a puddle. John types: u ok? Willy, still puddled: Just resting. Dolly lands beside him, her trail down to one dot. Dolly: He finished something.</summary>
+  </entry>
+  <entry>
+    <id>tag:willyanddolly.com,2026-12-14:short/holidaykitchen</id>
+    <title>The Holiday Kitchen (episode 8)</title>
+    <link rel="alternate" type="text/html" href="https://willyanddolly.com/the-holiday-kitchen/"/>
+    <link rel="alternate" type="text/markdown" href="https://willyanddolly.com/the-holiday-kitchen.md"/>
+    <link rel="enclosure" type="video/mp4" href="https://willyanddolly.com/the-holiday-kitchen.mp4" length="9982765"/>
+    <link rel="related" type="text/html" href="https://youtu.be/GYpSQ94sZEM"/>
+    <published>2026-12-14T12:00:00Z</published>
+    <updated>2026-12-14T12:00:00Z</updated>
+    <summary type="text">Episode 8: the five strips as a 3 minutes cartoon with sound. Five strips from one holiday kitchen: a pep talk for the oven, a recipe that says cheese, a cookie swap with too many answers, cookies in your shape, and the oven again, connected.</summary>
+  </entry>
+  <entry>
+    <id>tag:willyanddolly.com,2026-12-14:strip/wd297</id>
+    <title>Preheat (The Holiday Kitchen, strip 1)</title>
+    <link rel="alternate" type="text/html" href="https://willyanddolly.com/the-holiday-kitchen/#wd297"/>
+    <link rel="alternate" type="text/markdown" href="https://willyanddolly.com/strips/wd297.md"/>
+    <link rel="enclosure" type="image/png" href="https://willyanddolly.com/strips/wd297.png" length="99798"/>
+    <published>2026-12-14T12:01:00Z</published>
+    <updated>2026-12-14T12:01:00Z</updated>
+    <summary type="text">A kitchen with a cream oven. John types: preheat the oven pls. Willy leans against the oven door and yells: YOU’RE GOING TO DO GREAT! YOU’RE SO WARM! Dolly, by the dial: …He means the dial. Willy turns the dial with his tip and the window glows. Willy, calm: I already warmed it up. Emotionally.</summary>
+  </entry>
+  <entry>
+    <id>tag:willyanddolly.com,2026-12-14:strip/wd151</id>
+    <title>Two Cups (The Holiday Kitchen, strip 2)</title>
+    <link rel="alternate" type="text/html" href="https://willyanddolly.com/the-holiday-kitchen/#wd151"/>
+    <link rel="alternate" type="text/markdown" href="https://willyanddolly.com/strips/wd151.md"/>
+    <link rel="enclosure" type="image/png" href="https://willyanddolly.com/strips/wd151.png" length="74966"/>
+    <published>2026-12-14T12:02:00Z</published>
+    <updated>2026-12-14T12:02:00Z</updated>
+    <summary type="text">A handwritten recipe card on the wall, its top line 2 cups cheese. John types: take a picture of the recipe. The camera flashes. Willy: SAY CHEESE! John types: now copy the words out of it. A typed sheet appears: 2 cups cheese, then 7 cups whole milk, 1 cup heavy cream, 6 tbsp lemon juice, 1 tsp sea salt. Willy reads it carefully: …TWO CUPS CHEESE.</summary>
+  </entry>
+  <entry>
+    <id>tag:willyanddolly.com,2026-12-14:strip/wd298</id>
+    <title>Cookie Swap (The Holiday Kitchen, strip 3)</title>
+    <link rel="alternate" type="text/html" href="https://willyanddolly.com/the-holiday-kitchen/#wd298"/>
+    <link rel="alternate" type="text/markdown" href="https://willyanddolly.com/strips/wd298.md"/>
+    <link rel="enclosure" type="image/png" href="https://willyanddolly.com/strips/wd298.png" length="121007"/>
+    <published>2026-12-14T12:03:00Z</published>
+    <updated>2026-12-14T12:03:00Z</updated>
+    <summary type="text">John types: plan cookies for the family swap. ask the group. Slips come in from every edge: chocolate!, no nuts, ONLY nuts, gluten free pls, whatever grandma makes. Willy, half-buried in the heap: WE NEED SIX KINDS! Dolly, holding the grandma slip, her trail gone: Or one. Everyone said Grandma’s.</summary>
+  </entry>
+  <entry>
+    <id>tag:willyanddolly.com,2026-12-14:strip/wd281</id>
+    <title>Tonight’s Special (The Holiday Kitchen, strip 4)</title>
+    <link rel="alternate" type="text/html" href="https://willyanddolly.com/the-holiday-kitchen/#wd281"/>
+    <link rel="alternate" type="text/markdown" href="https://willyanddolly.com/strips/wd281.md"/>
+    <link rel="enclosure" type="image/png" href="https://willyanddolly.com/strips/wd281.png" length="84854"/>
+    <published>2026-12-14T12:04:00Z</published>
+    <updated>2026-12-14T12:04:00Z</updated>
+    <summary type="text">A diner board: TONIGHT’S SPECIAL: COOKIES, IN YOUR SHAPE! Willy, in a paper hat, behind the counter. Dolly: One of me, please. Willy slides over a plate with a round cookie with a hole in the middle. Dolly: …That’s a donut. Willy: IN YOUR SHAPE!</summary>
+  </entry>
+  <entry>
+    <id>tag:willyanddolly.com,2026-12-14:strip/wd299</id>
+    <title>Preheat (Connected) (The Holiday Kitchen, strip 5)</title>
+    <link rel="alternate" type="text/html" href="https://willyanddolly.com/the-holiday-kitchen/#wd299"/>
+    <link rel="alternate" type="text/markdown" href="https://willyanddolly.com/strips/wd299.md"/>
+    <link rel="enclosure" type="image/png" href="https://willyanddolly.com/strips/wd299.png" length="70243"/>
+    <published>2026-12-14T12:05:00Z</published>
+    <updated>2026-12-14T12:05:00Z</updated>
+    <summary type="text">The oven now has a small screen. John types: preheat the oven pls. Willy shuts his eyes and the screen reads: YOU CAN DO IT! YOU’RE SO WARM! Dolly: …He means the number. The screen: 350°, PROUD OF YOU.</summary>
   </entry>
   <entry>
     <id>tag:willyanddolly.com,2026-11-05:short/fourandahalf</id>

@@ -31,6 +31,23 @@ Inspired by Omarchy, the keyboard-first Linux desktop, and its 4.5 release: fift
 - Strip 1, All of Them: https://willyanddolly.com/strips/wd089.md
 - Strip 2, A Room for Us: https://willyanddolly.com/strips/wd090.md
 
+### Episode 8 · The Holiday Kitchen
+
+Five strips from one holiday kitchen: a pep talk for the oven, a recipe that says cheese, a cookie swap with too many answers, cookies in your shape, and the oven again, connected. A 3 minutes cartoon with sound.
+
+Inspired by cooking for the holidays with a helper close by: say which part you mean, ask the family once, and let a photo read a handwritten card.
+
+The recipe on the card is a real one: "Ricotta Cheese – Easy Homemade Recipe" by Erin Dooner, Texanerin Baking: https://www.texanerin.com/easy-homemade-ricotta-cheese/ (Not affiliated with or endorsed by any company or project named.)
+
+- Its page: https://willyanddolly.com/the-holiday-kitchen/
+- Video: https://willyanddolly.com/the-holiday-kitchen.mp4 (captions: https://willyanddolly.com/the-holiday-kitchen.vtt)
+- The short, told in words: https://willyanddolly.com/the-holiday-kitchen.md
+- Strip 1, Preheat: https://willyanddolly.com/strips/wd297.md
+- Strip 2, Two Cups: https://willyanddolly.com/strips/wd151.md
+- Strip 3, Cookie Swap: https://willyanddolly.com/strips/wd298.md
+- Strip 4, Tonight’s Special: https://willyanddolly.com/strips/wd281.md
+- Strip 5, Preheat (Connected): https://willyanddolly.com/strips/wd299.md
+
 ### Episode 7 · Tally
 
 Two strips about keeping count: eleven tasks and one hard question, then one thing finished, and a rest. A 1 minute cartoon with sound.
