@@ -31,6 +31,20 @@ Inspired by Omarchy, the keyboard-first Linux desktop, and its 4.5 release: fift
 - Strip 1, All of Them: https://willyanddolly.com/strips/wd089.md
 - Strip 2, A Room for Us: https://willyanddolly.com/strips/wd090.md
 
+### Episode 9 · Peace and Quiet
+
+Four strips for the holidays: a present that isn’t a sweater, cards for everyone on the list, the quietest gift, and less screen time, sort of. A 3 minutes cartoon with sound.
+
+Inspired by holiday lists, quiet wishes and New Year's resolutions, and by helpers who take every word at its word.
+
+- Its page: https://willyanddolly.com/peace-and-quiet/
+- Video: https://willyanddolly.com/peace-and-quiet.mp4 (captions: https://willyanddolly.com/peace-and-quiet.vtt)
+- The short, told in words: https://willyanddolly.com/peace-and-quiet.md
+- Strip 1, Not a Sweater: https://willyanddolly.com/strips/wd043.md
+- Strip 2, Dear Butter: https://willyanddolly.com/strips/wd044.md
+- Strip 3, Peace and Quiet: https://willyanddolly.com/strips/wd045.md
+- Strip 4, Less Screen: https://willyanddolly.com/strips/wd046.md
+
 ### Episode 8 · The Holiday Kitchen
 
 Five strips from one holiday kitchen: a pep talk for the oven, a recipe that says cheese, a cookie swap with too many answers, cookies in your shape, and the oven again, connected. A 3 minutes cartoon with sound.

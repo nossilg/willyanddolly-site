@@ -5,7 +5,7 @@
   <link rel="self" type="application/atom+xml" href="https://willyanddolly.com/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://willyanddolly.com/"/>
   <id>https://willyanddolly.com/</id>
-  <updated>2026-12-14T12:05:00Z</updated>
+  <updated>2026-12-21T12:04:00Z</updated>
   <author><name>Willy and Dolly</name></author>
   <icon>https://willyanddolly.com/favicon.svg</icon>
   <entry>
@@ -732,6 +732,57 @@
     <published>2026-12-14T12:05:00Z</published>
     <updated>2026-12-14T12:05:00Z</updated>
     <summary type="text">The oven now has a small screen. John types: preheat the oven pls. Willy shuts his eyes and the screen reads: YOU CAN DO IT! YOU’RE SO WARM! Dolly: …He means the number. The screen: 350°, PROUD OF YOU.</summary>
+  </entry>
+  <entry>
+    <id>tag:willyanddolly.com,2026-12-21:short/peaceandquiet</id>
+    <title>Peace and Quiet (episode 9)</title>
+    <link rel="alternate" type="text/html" href="https://willyanddolly.com/peace-and-quiet/"/>
+    <link rel="alternate" type="text/markdown" href="https://willyanddolly.com/peace-and-quiet.md"/>
+    <link rel="enclosure" type="video/mp4" href="https://willyanddolly.com/peace-and-quiet.mp4" length="6942729"/>
+    <link rel="related" type="text/html" href="https://youtu.be/XhxAd4ZTL9Y"/>
+    <published>2026-12-21T12:00:00Z</published>
+    <updated>2026-12-21T12:00:00Z</updated>
+    <summary type="text">Episode 9: the four strips as a 3 minutes cartoon with sound. Four strips for the holidays: a present that isn’t a sweater, cards for everyone on the list, the quietest gift, and less screen time, sort of.</summary>
+  </entry>
+  <entry>
+    <id>tag:willyanddolly.com,2026-12-21:strip/wd043</id>
+    <title>Not a Sweater (Peace and Quiet, strip 1)</title>
+    <link rel="alternate" type="text/html" href="https://willyanddolly.com/peace-and-quiet/#wd043"/>
+    <link rel="alternate" type="text/markdown" href="https://willyanddolly.com/strips/wd043.md"/>
+    <link rel="enclosure" type="image/png" href="https://willyanddolly.com/strips/wd043.png" length="116978"/>
+    <published>2026-12-21T12:01:00Z</published>
+    <updated>2026-12-21T12:01:00Z</updated>
+    <summary type="text">John types: wrap moms present. dont let her guess what it is. Willy: On it! He nudges in a soft, lumpy green present with a pink bow. Its tag, up close: NOT A SWEATER. Dolly looks it over: …She’ll guess.</summary>
+  </entry>
+  <entry>
+    <id>tag:willyanddolly.com,2026-12-21:strip/wd044</id>
+    <title>Dear Butter (Peace and Quiet, strip 2)</title>
+    <link rel="alternate" type="text/html" href="https://willyanddolly.com/peace-and-quiet/#wd044"/>
+    <link rel="alternate" type="text/markdown" href="https://willyanddolly.com/strips/wd044.md"/>
+    <link rel="enclosure" type="image/png" href="https://willyanddolly.com/strips/wd044.png" length="111992"/>
+    <published>2026-12-21T12:02:00Z</published>
+    <updated>2026-12-21T12:02:00Z</updated>
+    <summary type="text">A list pinned to the wall: MILK, EGGS, BUTTER. John types: can u write a card to everyone on my list? Dolly: Which li— Willy: On it! Cards stack up: Dear Milk, warm wishes. Dear Eggs, thinking of you. John types: the OTHER list. Willy adds the last card, Dear Butter, happy holidays! Willy: Butter’s going to be so happy.</summary>
+  </entry>
+  <entry>
+    <id>tag:willyanddolly.com,2026-12-21:strip/wd045</id>
+    <title>Peace and Quiet (Peace and Quiet, strip 3)</title>
+    <link rel="alternate" type="text/html" href="https://willyanddolly.com/peace-and-quiet/#wd045"/>
+    <link rel="alternate" type="text/markdown" href="https://willyanddolly.com/strips/wd045.md"/>
+    <link rel="enclosure" type="image/png" href="https://willyanddolly.com/strips/wd045.png" length="58330"/>
+    <published>2026-12-21T12:03:00Z</published>
+    <updated>2026-12-21T12:03:00Z</updated>
+    <summary type="text">John types: all i want for the holidays is some peace and quiet. Willy and Dolly sit very still, then stiller, Willy trembling. John types: …u guys ok? Willy yells: WE’RE BEING QUIET! Dolly whispers: …We’re your present.</summary>
+  </entry>
+  <entry>
+    <id>tag:willyanddolly.com,2026-12-21:strip/wd046</id>
+    <title>Less Screen (Peace and Quiet, strip 4)</title>
+    <link rel="alternate" type="text/html" href="https://willyanddolly.com/peace-and-quiet/#wd046"/>
+    <link rel="alternate" type="text/markdown" href="https://willyanddolly.com/strips/wd046.md"/>
+    <link rel="enclosure" type="image/png" href="https://willyanddolly.com/strips/wd046.png" length="62799"/>
+    <published>2026-12-21T12:04:00Z</published>
+    <updated>2026-12-21T12:04:00Z</updated>
+    <summary type="text">John types: new years resolution: less screen time. help me stick to it. Willy: On it! He nudges Dolly toward the edge. Willy: You’ve got this, John! The panel is empty. Still empty, John types: wait come back i need a recipe</summary>
   </entry>
   <entry>
     <id>tag:willyanddolly.com,2026-11-05:short/fourandahalf</id>

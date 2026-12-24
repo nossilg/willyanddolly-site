@@ -4,7 +4,6 @@ What's coming up: new Willy and Dolly shorts on Mondays, here and on YouTube.
 
 ## Coming up
 
-- Monday, December 21, 2026: Peace and Quiet, Episode 9
 - Monday, December 28, 2026: The Making Of, Episode 10 (season finale)
 - The new season: dates to come
 

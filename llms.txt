@@ -27,6 +27,7 @@
 - [Just Ask, told in words](https://willyanddolly.com/just-ask.md): episode 6, scene by scene
 - [Tally, told in words](https://willyanddolly.com/tally.md): episode 7, scene by scene
 - [The Holiday Kitchen, told in words](https://willyanddolly.com/the-holiday-kitchen.md): episode 8, scene by scene
+- [Peace and Quiet, told in words](https://willyanddolly.com/peace-and-quiet.md): episode 9, scene by scene
 - [Four and a Half, told in words](https://willyanddolly.com/four-and-a-half.md): 1 of 2, scene by scene
 - [Side by Side, told in words](https://willyanddolly.com/side-by-side.md): 2 of 2, scene by scene
 
@@ -88,6 +89,10 @@
 - [Cookie Swap](https://willyanddolly.com/strips/wd298.md): The Holiday Kitchen, strip 3 of 5, panel by panel
 - [Tonight’s Special](https://willyanddolly.com/strips/wd281.md): The Holiday Kitchen, strip 4 of 5, panel by panel
 - [Preheat (Connected)](https://willyanddolly.com/strips/wd299.md): The Holiday Kitchen, strip 5 of 5, panel by panel
+- [Not a Sweater](https://willyanddolly.com/strips/wd043.md): Peace and Quiet, strip 1 of 4, panel by panel
+- [Dear Butter](https://willyanddolly.com/strips/wd044.md): Peace and Quiet, strip 2 of 4, panel by panel
+- [Peace and Quiet](https://willyanddolly.com/strips/wd045.md): Peace and Quiet, strip 3 of 4, panel by panel
+- [Less Screen](https://willyanddolly.com/strips/wd046.md): Peace and Quiet, strip 4 of 4, panel by panel
 - [All of Them](https://willyanddolly.com/strips/wd089.md): Four and a Half, strip 1 of 2, panel by panel
 - [A Room for Us](https://willyanddolly.com/strips/wd090.md): Four and a Half, strip 2 of 2, panel by panel
 - [Knock First](https://willyanddolly.com/strips/wd051.md): Side by Side, strip 1 of 5, panel by panel
@@ -144,6 +149,7 @@
 - [Just Ask: captions](https://willyanddolly.com/just-ask.vtt) and [the short](https://willyanddolly.com/just-ask.mp4)
 - [Tally: captions](https://willyanddolly.com/tally.vtt) and [the short](https://willyanddolly.com/tally.mp4)
 - [The Holiday Kitchen: captions](https://willyanddolly.com/the-holiday-kitchen.vtt) and [the short](https://willyanddolly.com/the-holiday-kitchen.mp4)
+- [Peace and Quiet: captions](https://willyanddolly.com/peace-and-quiet.vtt) and [the short](https://willyanddolly.com/peace-and-quiet.mp4)
 - [Four and a Half: captions](https://willyanddolly.com/four-and-a-half.vtt) and [the short](https://willyanddolly.com/four-and-a-half.mp4)
 - [Side by Side: captions](https://willyanddolly.com/side-by-side.vtt) and [the short](https://willyanddolly.com/side-by-side.mp4)
 - [Willy and Dolly on YouTube](https://www.youtube.com/@willyanddolly): new episodes
