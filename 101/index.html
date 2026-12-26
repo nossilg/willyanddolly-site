@@ -45,6 +45,8 @@ h2{margin:0;font-size:34px;font-weight:700;text-align:center}
 background:#D7262B;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 0 #1E1B18;padding:0}
 .play[hidden]{display:none}
 .play:focus-visible{outline:4px solid #B07F12;outline-offset:4px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:28px;width:100%}.duo>div{display:flex;flex-direction:column;gap:14px;min-width:0}
+.duo .play{left:92.5%;top:87%;width:54px;height:54px;border-radius:27px;border-width:3px;box-shadow:0 4px 0 #1E1B18}.duo .play svg{width:21px;height:23px}
 .note{margin:0;font-size:18px;color:#4A433C}.note a{color:#4A433C}.center{text-align:center}
 .strips{display:flex;flex-direction:column;gap:40px}
 .strips h3{margin:8px 0 0;font-size:24px;font-weight:700;text-align:center}
@@ -81,6 +83,7 @@ main.episode{padding-top:32px;gap:56px}
 .talk h2{font-size:30px;text-align:left;margin:22px 0 0}
 .talk p,.talk ul,.talk ol{margin:0}.talk li{margin:8px 0}
 .talk ol li::marker{font-weight:700;color:#B07F12}
+@media (max-width:700px){.duo{grid-template-columns:1fr}}
 @media (max-width:600px){
 .inspired{font-size:17px}.more{font-size:18px;padding:10px 0}.eps{gap:16px}
 .ep{gap:14px;padding:12px;border-radius:16px}.ep img{width:96px;height:96px;flex-basis:96px;border-radius:10px}

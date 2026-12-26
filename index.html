@@ -45,6 +45,8 @@ h2{margin:0;font-size:34px;font-weight:700;text-align:center}
 background:#D7262B;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 0 #1E1B18;padding:0}
 .play[hidden]{display:none}
 .play:focus-visible{outline:4px solid #B07F12;outline-offset:4px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:28px;width:100%}.duo>div{display:flex;flex-direction:column;gap:14px;min-width:0}
+.duo .play{left:92.5%;top:87%;width:54px;height:54px;border-radius:27px;border-width:3px;box-shadow:0 4px 0 #1E1B18}.duo .play svg{width:21px;height:23px}
 .note{margin:0;font-size:18px;color:#4A433C}.note a{color:#4A433C}.center{text-align:center}
 .strips{display:flex;flex-direction:column;gap:40px}
 .strips h3{margin:8px 0 0;font-size:24px;font-weight:700;text-align:center}
@@ -81,6 +83,7 @@ main.episode{padding-top:32px;gap:56px}
 .talk h2{font-size:30px;text-align:left;margin:22px 0 0}
 .talk p,.talk ul,.talk ol{margin:0}.talk li{margin:8px 0}
 .talk ol li::marker{font-weight:700;color:#B07F12}
+@media (max-width:700px){.duo{grid-template-columns:1fr}}
 @media (max-width:600px){
 .inspired{font-size:17px}.more{font-size:18px;padding:10px 0}.eps{gap:16px}
 .ep{gap:14px;padding:12px;border-radius:16px}.ep img{width:96px;height:96px;flex-basis:96px;border-radius:10px}
@@ -130,8 +133,16 @@ color:#C9772F;font:700 18px ui-monospace,"Liberation Mono","DejaVu Sans Mono","C
 
 <section class="start" aria-labelledby="spot">
 <h2 id="spot">Spotlight</h2>
+<div class="duo">
+<div>
+<div class="player music"><button class="yt" data-yt="FcWN2FhlTlo" aria-label="Play Ode to Builders: The Spark Gets Loose from YouTube"><img src="/the-spark-gets-loose.jpg" alt="“Ode to Builders, The Spark Gets Loose” in the night sky beside a giant tree made of typed letters, hung with handmade things, a bright star with sparks flying off it on top, and Willy, a bug, a flower and a dog in the snow in front of a small town with its windows lit." width="1280" height="720" loading="lazy"><span class="play"><svg width="40" height="44" viewBox="0 0 40 44" aria-hidden="true"><path d="M8,4 L36,22 L8,40 Z" fill="#F7F2E8" stroke="#F7F2E8" stroke-width="4" stroke-linejoin="round"/></svg></span></button></div>
+<p class="note"><a href="https://youtu.be/FcWN2FhlTlo">&quot;Ode to Builders: The Spark Gets Loose,&quot; a thank-you to everyone who builds and makes things. Somebody strikes a match, and a whole town wakes up. Make one small thing, and show it to somebody. Watch on YouTube →</a> Plays from YouTube.</p>
+</div>
+<div>
 <div class="player music"><button class="yt" data-yt="lo1ZNZ0jHa0" aria-label="Play One More on the Wall from YouTube"><img src="/one-more-on-the-wall.jpg" alt="“One More on the Wall” in a night sky full of gold sparks and tally marks, over a glowing red and yellow striped tent, with Willy, Dolly and six small round ghosts smiling out front." width="1280" height="720" loading="lazy"><span class="play"><svg width="40" height="44" viewBox="0 0 40 44" aria-hidden="true"><path d="M8,4 L36,22 L8,40 Z" fill="#F7F2E8" stroke="#F7F2E8" stroke-width="4" stroke-linejoin="round"/></svg></span></button></div>
 <p class="note"><a href="https://youtu.be/lo1ZNZ0jHa0">&quot;One More on the Wall,&quot; a song about practice, and about losing count. Every try gives off light: one tally mark on a dark wall, then a whole tent full of them, then the sky. Stay for the very end; there&#x27;s a card in it for you. Watch on YouTube →</a> Plays from YouTube.</p>
+</div>
+</div>
 <script>document.querySelectorAll(".yt").forEach(function(b){b.addEventListener("click",function(){var f=document.createElement("iframe");f.src="https://www.youtube-nocookie.com/embed/"+b.dataset.yt+"?autoplay=1";f.title=b.getAttribute("aria-label");f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;b.replaceWith(f);});});</script>
 <p class="note"><a href="https://makenotmolt.com/">Make your own → makenotmolt.com</a>: free classes and kits.</p>
 </section>
