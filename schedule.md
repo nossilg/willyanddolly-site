@@ -11,6 +11,7 @@ What's coming up, and what came out when. New Willy and Dolly shorts on Mondays,
 
 ### December 2026
 
+- Friday, December 25, 2026: [One More on the Wall](https://youtu.be/lo1ZNZ0jHa0), Music video
 - Thursday, December 24, 2026: [Ode to Builders: The Spark Gets Loose](https://youtu.be/FcWN2FhlTlo), Music video
 - Thursday, December 24, 2026: [Make a Bad One](https://youtu.be/KwJPDUE4S_g), Music video
 - Monday, December 21, 2026: [Peace and Quiet](https://willyanddolly.com/peace-and-quiet/), Episode 9
